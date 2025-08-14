@@ -12,7 +12,7 @@ export default function Home() {
     );
 }
 
-const styles = StylesSheet.create({
+const styles = StyleSheet.create({
     container: { flex: 1, justfyContent: "center", alignItems: "center" },
     titulo: { fontSize: 24, fontWeight: "bold"},
 });

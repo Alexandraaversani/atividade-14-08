@@ -1,7 +1,7 @@
 import { View, Text, Button, StyleSheet } from "react-native";
 import { Link } from "expo-router";
 
-export default function Home() {
+export default function Sobre() {
     return (
         <View style={StyleSheet.container}>
             <Text style={StyleSheet.titulo}> ℹ️ Sobre o App</Text>
@@ -12,7 +12,7 @@ export default function Home() {
     );
 }
 
-const styles = StylesSheet.create({
+const styles = StyleSheet.create({
     container: { flex: 1, justfyContent: "center", alignItems: "center" },
     titulo: { fontSize: 24, fontWeight: "bold"},
 });
